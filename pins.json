@@ -1,0 +1,148 @@
+{
+  "pins": [
+    {
+      "id": "P01_TAVERN",
+      "name": "P01 — Taverne (Interrogatoire)",
+      "kind": "discussion",
+      "x": 0.5,
+      "y": 0.58,
+      "icon": "◼️",
+      "ui": "discussion"
+    },
+    {
+      "id": "CAP_LYTHERION",
+      "name": "Lythérion (Capitale Bazéide)",
+      "kind": "city",
+      "tier": "capital",
+      "fortified": true,
+      "x": 0.52,
+      "y": 0.55,
+      "icon": "⬛",
+      "ui": "city",
+      "subpins": [
+        {
+          "id": "LYTH_INN",
+          "name": "Auberge",
+          "subtype": "inn",
+          "x": 0.52,
+          "y": 0.557,
+          "icon": "🟥",
+          "ui": "discussion"
+        },
+        {
+          "id": "LYTH_FORGE",
+          "name": "Forge",
+          "subtype": "forge",
+          "x": 0.525,
+          "y": 0.548,
+          "icon": "🟧",
+          "ui": "merchant"
+        },
+        {
+          "id": "LYTH_LIBRARY",
+          "name": "Bibliothèque",
+          "subtype": "library",
+          "x": 0.535,
+          "y": 0.552,
+          "icon": "🟪",
+          "ui": "discussion"
+        },
+        {
+          "id": "LYTH_MARKET",
+          "name": "Marché",
+          "subtype": "market",
+          "x": 0.515,
+          "y": 0.558,
+          "icon": "🟩",
+          "ui": "merchant"
+        }
+      ]
+    },
+    {
+      "id": "CITY_AUBECROIX",
+      "name": "Aubecroix (Grande cité)",
+      "kind": "city",
+      "tier": "big",
+      "fortified": true,
+      "x": 0.4,
+      "y": 0.62,
+      "icon": "⬛",
+      "ui": "city"
+    },
+    {
+      "id": "CITY_PORT_SEREIN",
+      "name": "Port-Serein (Grande cité)",
+      "kind": "city",
+      "tier": "big",
+      "fortified": false,
+      "x": 0.3,
+      "y": 0.72,
+      "icon": "⬜",
+      "ui": "city"
+    },
+    {
+      "id": "CAP_KIVRUCHE",
+      "name": "Kiv’Ruche (Capitale gobeline)",
+      "kind": "city",
+      "tier": "capital",
+      "fortified": true,
+      "x": 0.83,
+      "y": 0.22,
+      "icon": "⬛",
+      "ui": "city"
+    },
+    {
+      "id": "ROOR_KHARDUMRA",
+      "name": "Khar-Dûmra (Village royal orc)",
+      "kind": "city",
+      "tier": "capital",
+      "fortified": false,
+      "x": 0.22,
+      "y": 0.2,
+      "icon": "⬜",
+      "ui": "city"
+    },
+    {
+      "id": "PVP_ARENA_01",
+      "name": "Arène PvP",
+      "kind": "pvp",
+      "x": 0.6,
+      "y": 0.63,
+      "icon": "⬛",
+      "ui": "pvp"
+    },
+    {
+      "id": "P01_COMBAT_TUTO",
+      "name": "P01 — Tutoriel Combat (Mentor)",
+      "kind": "combat",
+      "x": 0.53,
+      "y": 0.585,
+      "icon": "◆",
+      "ui": "combat",
+      "requires": {
+        "campaign_p01_completed": true
+      }
+    },
+    {
+      "id": "CO1",
+      "name": "CO1 — Interrogatoire (Taverne)",
+      "kind": "campaign",
+      "x": 0.5,
+      "y": 0.58,
+      "icon": "◼️",
+      "ui": "campaign"
+    },
+    {
+      "id": "CO1_MENTOR",
+      "name": "Mentor — Tutoriel combat",
+      "kind": "combat",
+      "x": 0.53,
+      "y": 0.585,
+      "icon": "◆",
+      "ui": "combat",
+      "requires": {
+        "co1_completed": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,4051 @@
+{
+  "symbols": {
+    "O": {
+      "name": "Attente",
+      "cost": 0
+    },
+    "X": {
+      "name": "Attaque légère",
+      "cost": 1
+    },
+    "▢": {
+      "name": "Garde",
+      "cost": 1
+    },
+    "⇌": {
+      "name": "Déstabilisation",
+      "cost": 1
+    },
+    "✦": {
+      "name": "Attaque lourde",
+      "cost": 2
+    },
+    "△": {
+      "name": "Parade",
+      "cost": 2
+    }
+  },
+  "techniques": {
+    "base": [
+      {
+        "id": "base_001",
+        "tier": "base",
+        "name": "Verrou Protecteur",
+        "seq": [
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢."
+      },
+      {
+        "id": "base_002",
+        "tier": "base",
+        "name": "Repli Méthodique",
+        "seq": [
+          "O",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ ▢."
+      },
+      {
+        "id": "base_003",
+        "tier": "base",
+        "name": "Taille Rapide",
+        "seq": [
+          "X",
+          "⇌",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ⇌ X X."
+      },
+      {
+        "id": "base_004",
+        "tier": "base",
+        "name": "Percée Sec",
+        "seq": [
+          "X",
+          "O",
+          "X",
+          "⇌"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X O X ⇌."
+      },
+      {
+        "id": "base_005",
+        "tier": "base",
+        "name": "Posture Couvrant",
+        "seq": [
+          "⇌",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ ▢."
+      },
+      {
+        "id": "base_006",
+        "tier": "base",
+        "name": "Déséquilibre Calme",
+        "seq": [
+          "X",
+          "O",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X O ▢."
+      },
+      {
+        "id": "base_007",
+        "tier": "base",
+        "name": "Impact Précis",
+        "seq": [
+          "X",
+          "O",
+          "X",
+          "▢"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O X ▢."
+      },
+      {
+        "id": "base_008",
+        "tier": "base",
+        "name": "Pivot Calme",
+        "seq": [
+          "▢",
+          "O",
+          "X",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ O X O."
+      },
+      {
+        "id": "base_009",
+        "tier": "base",
+        "name": "Élan Tranchant",
+        "seq": [
+          "O",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O O X."
+      },
+      {
+        "id": "base_010",
+        "tier": "base",
+        "name": "Enchaînement Précis",
+        "seq": [
+          "O",
+          "X",
+          "⇌",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O X ⇌ X."
+      },
+      {
+        "id": "base_011",
+        "tier": "base",
+        "name": "Enchaînement Nerveux",
+        "seq": [
+          "⇌",
+          "X",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X X X."
+      },
+      {
+        "id": "base_012",
+        "tier": "base",
+        "name": "Frappe Tranchant",
+        "seq": [
+          "O",
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X O X."
+      },
+      {
+        "id": "base_013",
+        "tier": "base",
+        "name": "Enchaînement Sec",
+        "seq": [
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X."
+      },
+      {
+        "id": "base_014",
+        "tier": "base",
+        "name": "Cadence Réactif",
+        "seq": [
+          "⇌",
+          "O",
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O ▢ X."
+      },
+      {
+        "id": "base_015",
+        "tier": "base",
+        "name": "Poussée Appuyé",
+        "seq": [
+          "X",
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X O X."
+      },
+      {
+        "id": "base_016",
+        "tier": "base",
+        "name": "Enchaînement Explosif",
+        "seq": [
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X."
+      },
+      {
+        "id": "base_017",
+        "tier": "base",
+        "name": "Pique Sec",
+        "seq": [
+          "X",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X X."
+      },
+      {
+        "id": "base_018",
+        "tier": "base",
+        "name": "Coup Féroce",
+        "seq": [
+          "X",
+          "▢",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X ▢ O X."
+      },
+      {
+        "id": "base_019",
+        "tier": "base",
+        "name": "Déséquilibre Protecteur",
+        "seq": [
+          "X",
+          "▢",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ▢ ⇌."
+      },
+      {
+        "id": "base_020",
+        "tier": "base",
+        "name": "Ouverture Patient",
+        "seq": [
+          "⇌",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O."
+      },
+      {
+        "id": "base_021",
+        "tier": "base",
+        "name": "Repli Stable",
+        "seq": [
+          "X",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : X ▢ ▢."
+      },
+      {
+        "id": "base_022",
+        "tier": "base",
+        "name": "Pique Mordant",
+        "seq": [
+          "X",
+          "⇌",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ⇌ O."
+      },
+      {
+        "id": "base_023",
+        "tier": "base",
+        "name": "Manœuvre Réactif",
+        "seq": [
+          "O",
+          "▢",
+          "O",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O ▢ O X."
+      },
+      {
+        "id": "base_024",
+        "tier": "base",
+        "name": "Repli Couvrant",
+        "seq": [
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢."
+      },
+      {
+        "id": "base_025",
+        "tier": "base",
+        "name": "Rempart Tenace",
+        "seq": [
+          "▢",
+          "O",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ O ▢ ▢."
+      },
+      {
+        "id": "base_026",
+        "tier": "base",
+        "name": "Impact Mordant",
+        "seq": [
+          "O",
+          "▢",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O ▢ X X."
+      },
+      {
+        "id": "base_027",
+        "tier": "base",
+        "name": "Posture Réactif",
+        "seq": [
+          "O",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ O."
+      },
+      {
+        "id": "base_028",
+        "tier": "base",
+        "name": "Coup Rapide",
+        "seq": [
+          "X",
+          "▢",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X ▢ X."
+      },
+      {
+        "id": "base_029",
+        "tier": "base",
+        "name": "Déséquilibre Méthodique",
+        "seq": [
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X ▢."
+      },
+      {
+        "id": "base_030",
+        "tier": "base",
+        "name": "Tempo Solide",
+        "seq": [
+          "O",
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O ▢ X."
+      },
+      {
+        "id": "base_031",
+        "tier": "base",
+        "name": "Mur Protecteur",
+        "seq": [
+          "▢",
+          "X",
+          "⇌",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ X ⇌ ▢."
+      },
+      {
+        "id": "base_032",
+        "tier": "base",
+        "name": "Taille Féroce",
+        "seq": [
+          "O",
+          "⇌",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ⇌ X O."
+      },
+      {
+        "id": "base_033",
+        "tier": "base",
+        "name": "Verrou Prudent",
+        "seq": [
+          "▢",
+          "⇌"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌."
+      },
+      {
+        "id": "base_034",
+        "tier": "base",
+        "name": "Cadence Méthodique",
+        "seq": [
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ X."
+      },
+      {
+        "id": "base_035",
+        "tier": "base",
+        "name": "Pivot Prudent",
+        "seq": [
+          "X",
+          "▢",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X ▢ O."
+      },
+      {
+        "id": "base_036",
+        "tier": "base",
+        "name": "Garde Sobre",
+        "seq": [
+          "O",
+          "▢",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ O ▢."
+      },
+      {
+        "id": "base_037",
+        "tier": "base",
+        "name": "Poussée Nerveux",
+        "seq": [
+          "X",
+          "O",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O X X."
+      },
+      {
+        "id": "base_038",
+        "tier": "base",
+        "name": "Posture Sobre",
+        "seq": [
+          "▢",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ O ▢."
+      },
+      {
+        "id": "base_039",
+        "tier": "base",
+        "name": "Assaut Tranchant",
+        "seq": [
+          "O",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X O."
+      },
+      {
+        "id": "base_040",
+        "tier": "base",
+        "name": "Mur Ancré",
+        "seq": [
+          "▢",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ ▢."
+      },
+      {
+        "id": "base_041",
+        "tier": "base",
+        "name": "Percée Mordant",
+        "seq": [
+          "X",
+          "▢",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X ▢ X X."
+      },
+      {
+        "id": "base_042",
+        "tier": "base",
+        "name": "Pique Tranchant",
+        "seq": [
+          "⇌",
+          "O",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O O X."
+      },
+      {
+        "id": "base_043",
+        "tier": "base",
+        "name": "Pivot Ancré",
+        "seq": [
+          "O",
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O X ▢."
+      },
+      {
+        "id": "base_044",
+        "tier": "base",
+        "name": "Enchaînement Appuyé",
+        "seq": [
+          "X",
+          "⇌"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ⇌."
+      },
+      {
+        "id": "base_045",
+        "tier": "base",
+        "name": "Taille Direct",
+        "seq": [
+          "X",
+          "X",
+          "▢"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X ▢."
+      },
+      {
+        "id": "base_046",
+        "tier": "base",
+        "name": "Blocage Tenace",
+        "seq": [
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ O."
+      },
+      {
+        "id": "base_047",
+        "tier": "base",
+        "name": "Pression Réactif",
+        "seq": [
+          "▢",
+          "X",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ X ⇌ ⇌."
+      },
+      {
+        "id": "base_048",
+        "tier": "base",
+        "name": "Pivot Prudent",
+        "seq": [
+          "▢",
+          "X",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ X ⇌."
+      },
+      {
+        "id": "base_049",
+        "tier": "base",
+        "name": "Mur Patient",
+        "seq": [
+          "▢",
+          "X",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ X ▢."
+      },
+      {
+        "id": "base_050",
+        "tier": "base",
+        "name": "Taille Rythmé",
+        "seq": [
+          "X",
+          "X",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X X O."
+      },
+      {
+        "id": "base_051",
+        "tier": "base",
+        "name": "Verrou Stable",
+        "seq": [
+          "▢",
+          "O",
+          "⇌",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ O ⇌ O."
+      },
+      {
+        "id": "base_052",
+        "tier": "base",
+        "name": "Cadence Stable",
+        "seq": [
+          "X",
+          "▢",
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X ▢ ▢ X."
+      },
+      {
+        "id": "base_053",
+        "tier": "base",
+        "name": "Frappe Brutal",
+        "seq": [
+          "⇌",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X."
+      },
+      {
+        "id": "base_054",
+        "tier": "base",
+        "name": "Frappe Féroce",
+        "seq": [
+          "X",
+          "O",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O O."
+      },
+      {
+        "id": "base_055",
+        "tier": "base",
+        "name": "Enchaînement Appuyé",
+        "seq": [
+          "⇌",
+          "X",
+          "X",
+          "▢"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X X ▢."
+      },
+      {
+        "id": "base_056",
+        "tier": "base",
+        "name": "Marteau Mordant",
+        "seq": [
+          "▢",
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : ▢ X O X."
+      },
+      {
+        "id": "base_057",
+        "tier": "base",
+        "name": "Coup Tendu",
+        "seq": [
+          "⇌",
+          "O",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O X O."
+      },
+      {
+        "id": "base_058",
+        "tier": "base",
+        "name": "Pique Féroce",
+        "seq": [
+          "▢",
+          "⇌",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ X X."
+      },
+      {
+        "id": "base_059",
+        "tier": "base",
+        "name": "Frappe Direct",
+        "seq": [
+          "X",
+          "X",
+          "X",
+          "▢"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X X ▢."
+      },
+      {
+        "id": "base_060",
+        "tier": "base",
+        "name": "Élan Explosif",
+        "seq": [
+          "X",
+          "X",
+          "O",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X O O."
+      },
+      {
+        "id": "base_061",
+        "tier": "base",
+        "name": "Charge Sec",
+        "seq": [
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O."
+      },
+      {
+        "id": "base_062",
+        "tier": "base",
+        "name": "Manœuvre Rigoureux",
+        "seq": [
+          "⇌",
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X ▢."
+      },
+      {
+        "id": "base_063",
+        "tier": "base",
+        "name": "Blocage Ancré",
+        "seq": [
+          "▢",
+          "X",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ X ▢ O."
+      },
+      {
+        "id": "base_064",
+        "tier": "base",
+        "name": "Poussée Rapide",
+        "seq": [
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O X."
+      },
+      {
+        "id": "base_065",
+        "tier": "base",
+        "name": "Impact Rythmé",
+        "seq": [
+          "⇌",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X O."
+      },
+      {
+        "id": "base_066",
+        "tier": "base",
+        "name": "Ruse Ancré",
+        "seq": [
+          "⇌",
+          "O",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O ⇌."
+      },
+      {
+        "id": "base_067",
+        "tier": "base",
+        "name": "Ouverture Réactif",
+        "seq": [
+          "⇌",
+          "X",
+          "▢",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X ▢ O."
+      },
+      {
+        "id": "base_068",
+        "tier": "base",
+        "name": "Couverture Ancré",
+        "seq": [
+          "▢",
+          "▢",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ ▢ O."
+      },
+      {
+        "id": "base_069",
+        "tier": "base",
+        "name": "Pression Solide",
+        "seq": [
+          "⇌",
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ ▢ X."
+      },
+      {
+        "id": "base_070",
+        "tier": "base",
+        "name": "Ouverture Ancré",
+        "seq": [
+          "▢",
+          "X",
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ X ▢ X."
+      },
+      {
+        "id": "base_071",
+        "tier": "base",
+        "name": "Rupture Calme",
+        "seq": [
+          "▢",
+          "O",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ O X."
+      },
+      {
+        "id": "base_072",
+        "tier": "base",
+        "name": "Tempo Solide",
+        "seq": [
+          "▢",
+          "X",
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ X X ▢."
+      },
+      {
+        "id": "base_073",
+        "tier": "base",
+        "name": "Assaut Tendu",
+        "seq": [
+          "⇌",
+          "X",
+          "⇌",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X ⇌ X."
+      },
+      {
+        "id": "base_074",
+        "tier": "base",
+        "name": "Posture Prudent",
+        "seq": [
+          "▢",
+          "O",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ O O ▢."
+      },
+      {
+        "id": "base_075",
+        "tier": "base",
+        "name": "Garde Patient",
+        "seq": [
+          "X",
+          "▢",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : X ▢ ▢ O."
+      },
+      {
+        "id": "base_076",
+        "tier": "base",
+        "name": "Couverture Ancré",
+        "seq": [
+          "O",
+          "⇌",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ⇌ ▢."
+      },
+      {
+        "id": "base_077",
+        "tier": "base",
+        "name": "Coup Vif",
+        "seq": [
+          "▢",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : ▢ X X."
+      },
+      {
+        "id": "base_078",
+        "tier": "base",
+        "name": "Bouclier Tenace",
+        "seq": [
+          "O",
+          "▢",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ ▢ ▢."
+      },
+      {
+        "id": "base_079",
+        "tier": "base",
+        "name": "Charge Tranchant",
+        "seq": [
+          "X",
+          "▢",
+          "X",
+          "⇌"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ▢ X ⇌."
+      },
+      {
+        "id": "base_080",
+        "tier": "base",
+        "name": "Manœuvre Protecteur",
+        "seq": [
+          "X",
+          "O",
+          "⇌",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X O ⇌ ▢."
+      },
+      {
+        "id": "base_081",
+        "tier": "base",
+        "name": "Frappe Féroce",
+        "seq": [
+          "O",
+          "X",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X X X."
+      },
+      {
+        "id": "base_082",
+        "tier": "base",
+        "name": "Assaut Brutal",
+        "seq": [
+          "O",
+          "O",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O O X X."
+      },
+      {
+        "id": "base_083",
+        "tier": "base",
+        "name": "Garde Stable",
+        "seq": [
+          "O",
+          "▢",
+          "⇌",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ▢ ⇌ O."
+      },
+      {
+        "id": "base_084",
+        "tier": "base",
+        "name": "Rupture Calme",
+        "seq": [
+          "⇌",
+          "O",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O O."
+      },
+      {
+        "id": "base_085",
+        "tier": "base",
+        "name": "Charge Direct",
+        "seq": [
+          "O",
+          "X",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X X O."
+      },
+      {
+        "id": "base_086",
+        "tier": "base",
+        "name": "Couverture Protecteur",
+        "seq": [
+          "O",
+          "▢",
+          "O",
+          "⇌"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ▢ O ⇌."
+      },
+      {
+        "id": "base_087",
+        "tier": "base",
+        "name": "Pivot Stable",
+        "seq": [
+          "O",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ⇌."
+      },
+      {
+        "id": "base_088",
+        "tier": "base",
+        "name": "Ouverture Patient",
+        "seq": [
+          "▢",
+          "⇌",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ X."
+      },
+      {
+        "id": "base_089",
+        "tier": "base",
+        "name": "Coup Direct",
+        "seq": [
+          "X",
+          "X",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X X X."
+      },
+      {
+        "id": "base_090",
+        "tier": "base",
+        "name": "Percée Rapide",
+        "seq": [
+          "X",
+          "X",
+          "▢",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X ▢ X."
+      },
+      {
+        "id": "base_091",
+        "tier": "base",
+        "name": "Ancrage Fermé",
+        "seq": [
+          "▢",
+          "⇌",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ ▢ ▢."
+      },
+      {
+        "id": "base_092",
+        "tier": "base",
+        "name": "Couverture Solide",
+        "seq": [
+          "X",
+          "⇌",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ⇌ ▢ ▢."
+      },
+      {
+        "id": "base_093",
+        "tier": "base",
+        "name": "Manœuvre Stable",
+        "seq": [
+          "▢",
+          "O",
+          "O",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ O O X."
+      },
+      {
+        "id": "base_094",
+        "tier": "base",
+        "name": "Ruse Couvrant",
+        "seq": [
+          "O",
+          "O",
+          "▢",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O O ▢ X."
+      },
+      {
+        "id": "base_095",
+        "tier": "base",
+        "name": "Charge Tranchant",
+        "seq": [
+          "X",
+          "O",
+          "▢",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O ▢ X."
+      },
+      {
+        "id": "base_096",
+        "tier": "base",
+        "name": "Déséquilibre Ancré",
+        "seq": [
+          "O",
+          "▢",
+          "X",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O ▢ X O."
+      },
+      {
+        "id": "base_097",
+        "tier": "base",
+        "name": "Tempo Stable",
+        "seq": [
+          "⇌",
+          "▢",
+          "X",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ ▢ X O."
+      },
+      {
+        "id": "base_098",
+        "tier": "base",
+        "name": "Rempart Réactif",
+        "seq": [
+          "▢",
+          "▢",
+          "X",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ X ▢."
+      },
+      {
+        "id": "base_099",
+        "tier": "base",
+        "name": "Repli Protecteur",
+        "seq": [
+          "▢",
+          "O",
+          "▢",
+          "⇌"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ O ▢ ⇌."
+      },
+      {
+        "id": "base_100",
+        "tier": "base",
+        "name": "Impact Explosif",
+        "seq": [
+          "O",
+          "X",
+          "X",
+          "▢"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X X ▢."
+      },
+      {
+        "id": "base_101",
+        "tier": "base",
+        "name": "Couverture Couvrant",
+        "seq": [
+          "O",
+          "O",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O O ▢ ▢."
+      },
+      {
+        "id": "base_102",
+        "tier": "base",
+        "name": "Tempo Tenace",
+        "seq": [
+          "▢",
+          "X",
+          "O",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ X O O."
+      },
+      {
+        "id": "base_103",
+        "tier": "base",
+        "name": "Rempart Protecteur",
+        "seq": [
+          "O",
+          "▢",
+          "▢",
+          "X"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ ▢ X."
+      },
+      {
+        "id": "base_104",
+        "tier": "base",
+        "name": "Bouclier Réactif",
+        "seq": [
+          "⇌",
+          "▢",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ ▢ O ▢."
+      },
+      {
+        "id": "base_105",
+        "tier": "base",
+        "name": "Rempart Protecteur",
+        "seq": [
+          "▢",
+          "O",
+          "X",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ O X ▢."
+      },
+      {
+        "id": "base_106",
+        "tier": "base",
+        "name": "Poussée Tranchant",
+        "seq": [
+          "X",
+          "X",
+          "X",
+          "⇌"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X X X ⇌."
+      },
+      {
+        "id": "base_107",
+        "tier": "base",
+        "name": "Frappe Brutal",
+        "seq": [
+          "X",
+          "O",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O X O."
+      },
+      {
+        "id": "base_108",
+        "tier": "base",
+        "name": "Posture Solide",
+        "seq": [
+          "▢",
+          "⇌",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ ▢."
+      },
+      {
+        "id": "base_109",
+        "tier": "base",
+        "name": "Charge Tranchant",
+        "seq": [
+          "X",
+          "⇌",
+          "▢",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ⇌ ▢ X."
+      },
+      {
+        "id": "base_110",
+        "tier": "base",
+        "name": "Marteau Explosif",
+        "seq": [
+          "O",
+          "⇌",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ⇌ X."
+      },
+      {
+        "id": "base_111",
+        "tier": "base",
+        "name": "Mur Réactif",
+        "seq": [
+          "▢",
+          "⇌",
+          "▢",
+          "X"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ ▢ X."
+      },
+      {
+        "id": "base_112",
+        "tier": "base",
+        "name": "Marteau Rapide",
+        "seq": [
+          "X",
+          "X",
+          "O",
+          "▢"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X O ▢."
+      },
+      {
+        "id": "base_113",
+        "tier": "base",
+        "name": "Blocage Solide",
+        "seq": [
+          "▢",
+          "▢",
+          "O",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ O O."
+      },
+      {
+        "id": "base_114",
+        "tier": "base",
+        "name": "Marteau Sec",
+        "seq": [
+          "X",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X X O."
+      },
+      {
+        "id": "base_115",
+        "tier": "base",
+        "name": "Blocage Protecteur",
+        "seq": [
+          "O",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O O ▢."
+      },
+      {
+        "id": "base_116",
+        "tier": "base",
+        "name": "Blocage Stable",
+        "seq": [
+          "▢",
+          "O",
+          "⇌"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ O ⇌."
+      },
+      {
+        "id": "base_117",
+        "tier": "base",
+        "name": "Pression Couvrant",
+        "seq": [
+          "⇌",
+          "X",
+          "O",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X O ▢."
+      },
+      {
+        "id": "base_118",
+        "tier": "base",
+        "name": "Rupture Sobre",
+        "seq": [
+          "⇌",
+          "O",
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O X ▢."
+      },
+      {
+        "id": "base_119",
+        "tier": "base",
+        "name": "Repli Méthodique",
+        "seq": [
+          "▢",
+          "▢",
+          "O",
+          "X"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ O X."
+      },
+      {
+        "id": "base_120",
+        "tier": "base",
+        "name": "Frappe Tranchant",
+        "seq": [
+          "▢",
+          "X",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : ▢ X X X."
+      },
+      {
+        "id": "base_121",
+        "tier": "base",
+        "name": "Frappe Tendu",
+        "seq": [
+          "O",
+          "X",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X X."
+      },
+      {
+        "id": "base_122",
+        "tier": "base",
+        "name": "Pique Tranchant",
+        "seq": [
+          "X",
+          "⇌",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ⇌ X O."
+      },
+      {
+        "id": "base_123",
+        "tier": "base",
+        "name": "Pique Sec",
+        "seq": [
+          "X",
+          "O",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X O O X."
+      },
+      {
+        "id": "base_124",
+        "tier": "base",
+        "name": "Ancrage Réactif",
+        "seq": [
+          "▢",
+          "X",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ X ▢ ▢."
+      },
+      {
+        "id": "base_125",
+        "tier": "base",
+        "name": "Élan Précis",
+        "seq": [
+          "⇌",
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ X O X."
+      },
+      {
+        "id": "base_126",
+        "tier": "base",
+        "name": "Rempart Patient",
+        "seq": [
+          "O",
+          "▢",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ ▢ O."
+      },
+      {
+        "id": "base_127",
+        "tier": "base",
+        "name": "Enchaînement Féroce",
+        "seq": [
+          "O",
+          "X",
+          "▢",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Démarre par une attente pour caler ton énergie. Séquence : O X ▢ X."
+      },
+      {
+        "id": "base_128",
+        "tier": "base",
+        "name": "Garde Ancré",
+        "seq": [
+          "▢",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ O."
+      },
+      {
+        "id": "base_129",
+        "tier": "base",
+        "name": "Tempo Calme",
+        "seq": [
+          "O",
+          "X",
+          "O",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O X O ▢."
+      },
+      {
+        "id": "base_130",
+        "tier": "base",
+        "name": "Rempart Réactif",
+        "seq": [
+          "O",
+          "▢",
+          "X",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O ▢ X ▢."
+      },
+      {
+        "id": "base_131",
+        "tier": "base",
+        "name": "Cadence Réactif",
+        "seq": [
+          "X",
+          "▢",
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X ▢ X ▢."
+      },
+      {
+        "id": "base_132",
+        "tier": "base",
+        "name": "Décalage Solide",
+        "seq": [
+          "X",
+          "O",
+          "O",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X O O ▢."
+      },
+      {
+        "id": "base_133",
+        "tier": "base",
+        "name": "Pique Nerveux",
+        "seq": [
+          "⇌",
+          "O",
+          "X"
+        ],
+        "description": "Offensive simple et lisible. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O X."
+      },
+      {
+        "id": "base_134",
+        "tier": "base",
+        "name": "Pivot Méthodique",
+        "seq": [
+          "▢",
+          "⇌",
+          "O",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ O X."
+      },
+      {
+        "id": "base_135",
+        "tier": "base",
+        "name": "Cadence Sobre",
+        "seq": [
+          "▢",
+          "▢",
+          "X",
+          "X"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : ▢ ▢ X X."
+      },
+      {
+        "id": "base_136",
+        "tier": "base",
+        "name": "Verrou Calme",
+        "seq": [
+          "O",
+          "X",
+          "▢",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Démarre par une attente pour caler ton énergie. Séquence : O X ▢ ▢."
+      },
+      {
+        "id": "base_137",
+        "tier": "base",
+        "name": "Tempo Sobre",
+        "seq": [
+          "X",
+          "▢",
+          "⇌",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ▢ ⇌ O."
+      },
+      {
+        "id": "base_138",
+        "tier": "base",
+        "name": "Garde Protecteur",
+        "seq": [
+          "⇌",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O ▢."
+      },
+      {
+        "id": "base_139",
+        "tier": "base",
+        "name": "Mur Stable",
+        "seq": [
+          "▢",
+          "O",
+          "▢",
+          "O"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ O ▢ O."
+      },
+      {
+        "id": "base_140",
+        "tier": "base",
+        "name": "Ruse Stable",
+        "seq": [
+          "O",
+          "⇌",
+          "O"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : O ⇌ O."
+      },
+      {
+        "id": "base_141",
+        "tier": "base",
+        "name": "Rupture Sobre",
+        "seq": [
+          "▢",
+          "⇌",
+          "X",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ⇌ X ⇌."
+      },
+      {
+        "id": "base_142",
+        "tier": "base",
+        "name": "Cadence Couvrant",
+        "seq": [
+          "O",
+          "O",
+          "X",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Démarre par une attente pour caler ton énergie. Séquence : O O X ▢."
+      },
+      {
+        "id": "base_143",
+        "tier": "base",
+        "name": "Ouverture Rigoureux",
+        "seq": [
+          "▢",
+          "X",
+          "O",
+          "⇌"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ X O ⇌."
+      },
+      {
+        "id": "base_144",
+        "tier": "base",
+        "name": "Rempart Ancré",
+        "seq": [
+          "▢",
+          "▢",
+          "X",
+          "⇌"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ▢ ▢ X ⇌."
+      },
+      {
+        "id": "base_145",
+        "tier": "base",
+        "name": "Ancrage Méthodique",
+        "seq": [
+          "X",
+          "▢",
+          "⇌",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : X ▢ ⇌ ▢."
+      },
+      {
+        "id": "base_146",
+        "tier": "base",
+        "name": "Garde Rigoureux",
+        "seq": [
+          "▢",
+          "X",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ X O ▢."
+      },
+      {
+        "id": "base_147",
+        "tier": "base",
+        "name": "Manœuvre Fermé",
+        "seq": [
+          "X",
+          "X",
+          "▢",
+          "▢"
+        ],
+        "description": "Mixte, utile pour tester l’adversaire. Séquence : X X ▢ ▢."
+      },
+      {
+        "id": "base_148",
+        "tier": "base",
+        "name": "Rempart Réactif",
+        "seq": [
+          "▢",
+          "▢",
+          "X"
+        ],
+        "description": "Défensive basique pour temporiser. Séquence : ▢ ▢ X."
+      },
+      {
+        "id": "base_149",
+        "tier": "base",
+        "name": "Couverture Fermé",
+        "seq": [
+          "⇌",
+          "O",
+          "O",
+          "▢"
+        ],
+        "description": "Défensive basique pour temporiser. Inclut un geste déstabilisant (peu courant au niveau base). Séquence : ⇌ O O ▢."
+      },
+      {
+        "id": "base_150",
+        "tier": "base",
+        "name": "Élan Vif",
+        "seq": [
+          "X",
+          "▢",
+          "X",
+          "O"
+        ],
+        "description": "Offensive simple et lisible. Séquence : X ▢ X O."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "advanced_001",
+        "tier": "advanced",
+        "name": "Marteau Vif",
+        "seq": [
+          "△",
+          "✦",
+          "▢",
+          "✦"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : △ ✦ ▢ ✦."
+      },
+      {
+        "id": "advanced_002",
+        "tier": "advanced",
+        "name": "Frappe lourde Précis",
+        "seq": [
+          "△",
+          "⇌",
+          "△",
+          "▢",
+          "✦",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ⇌ △ ▢ ✦ ▢."
+      },
+      {
+        "id": "advanced_003",
+        "tier": "advanced",
+        "name": "Choc Brutal",
+        "seq": [
+          "✦",
+          "✦",
+          "⇌",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ✦ ✦ ⇌ O."
+      },
+      {
+        "id": "advanced_004",
+        "tier": "advanced",
+        "name": "Frappe lourde Rapide",
+        "seq": [
+          "✦",
+          "▢",
+          "▢",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Séquence : ✦ ▢ ▢ ▢."
+      },
+      {
+        "id": "advanced_005",
+        "tier": "advanced",
+        "name": "Choc Direct",
+        "seq": [
+          "△",
+          "△",
+          "✦",
+          "▢",
+          "O",
+          "O"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : △ △ ✦ ▢ O O."
+      },
+      {
+        "id": "advanced_006",
+        "tier": "advanced",
+        "name": "Brise-garde Mordant",
+        "seq": [
+          "O",
+          "⇌",
+          "△",
+          "✦",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : O ⇌ △ ✦ ✦."
+      },
+      {
+        "id": "advanced_007",
+        "tier": "advanced",
+        "name": "Frappe lourde Tendu",
+        "seq": [
+          "△",
+          "X",
+          "X",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Séquence : △ X X ✦."
+      },
+      {
+        "id": "advanced_008",
+        "tier": "advanced",
+        "name": "Frappe lourde Rythmé",
+        "seq": [
+          "▢",
+          "✦",
+          "✦",
+          "✦",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Séquence : ▢ ✦ ✦ ✦ O."
+      },
+      {
+        "id": "advanced_009",
+        "tier": "advanced",
+        "name": "Frappe lourde Féroce",
+        "seq": [
+          "O",
+          "▢",
+          "⇌",
+          "△",
+          "✦"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : O ▢ ⇌ △ ✦."
+      },
+      {
+        "id": "advanced_010",
+        "tier": "advanced",
+        "name": "Marteau Mordant",
+        "seq": [
+          "⇌",
+          "▢",
+          "✦",
+          "△",
+          "✦",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ ▢ ✦ △ ✦ X."
+      },
+      {
+        "id": "advanced_011",
+        "tier": "advanced",
+        "name": "Marteau Rythmé",
+        "seq": [
+          "X",
+          "O",
+          "▢",
+          "△",
+          "O",
+          "✦"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : X O ▢ △ O ✦."
+      },
+      {
+        "id": "advanced_012",
+        "tier": "advanced",
+        "name": "Brise-garde Rapide",
+        "seq": [
+          "△",
+          "X",
+          "✦",
+          "X",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Séquence : △ X ✦ X ✦."
+      },
+      {
+        "id": "advanced_013",
+        "tier": "advanced",
+        "name": "Choc Appuyé",
+        "seq": [
+          "X",
+          "△",
+          "✦",
+          "▢",
+          "✦",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Séquence : X △ ✦ ▢ ✦ ✦."
+      },
+      {
+        "id": "advanced_014",
+        "tier": "advanced",
+        "name": "Marteau Mordant",
+        "seq": [
+          "△",
+          "△",
+          "✦",
+          "O",
+          "✦"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : △ △ ✦ O ✦."
+      },
+      {
+        "id": "advanced_015",
+        "tier": "advanced",
+        "name": "Brise-garde Sec",
+        "seq": [
+          "O",
+          "✦",
+          "▢",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : O ✦ ▢ △."
+      },
+      {
+        "id": "advanced_016",
+        "tier": "advanced",
+        "name": "Marteau Tranchant",
+        "seq": [
+          "X",
+          "O",
+          "✦",
+          "△"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Séquence : X O ✦ △."
+      },
+      {
+        "id": "advanced_017",
+        "tier": "advanced",
+        "name": "Choc Tendu",
+        "seq": [
+          "△",
+          "O",
+          "▢",
+          "✦",
+          "X"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : △ O ▢ ✦ X."
+      },
+      {
+        "id": "advanced_018",
+        "tier": "advanced",
+        "name": "Contre Méthodique",
+        "seq": [
+          "△",
+          "△",
+          "▢",
+          "O",
+          "△",
+          "⇌"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : △ △ ▢ O △ ⇌."
+      },
+      {
+        "id": "advanced_019",
+        "tier": "advanced",
+        "name": "Choc Tranchant",
+        "seq": [
+          "⇌",
+          "▢",
+          "✦",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ⇌ ▢ ✦ ▢."
+      },
+      {
+        "id": "advanced_020",
+        "tier": "advanced",
+        "name": "Brise-garde Nerveux",
+        "seq": [
+          "▢",
+          "✦",
+          "△",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : ▢ ✦ △ △."
+      },
+      {
+        "id": "advanced_021",
+        "tier": "advanced",
+        "name": "Choc Brutal",
+        "seq": [
+          "▢",
+          "X",
+          "▢",
+          "✦",
+          "X",
+          "⇌"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ▢ X ▢ ✦ X ⇌."
+      },
+      {
+        "id": "advanced_022",
+        "tier": "advanced",
+        "name": "Parade Réactif",
+        "seq": [
+          "△",
+          "X",
+          "▢",
+          "X",
+          "O",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Peut interrompre sur touche. Séquence : △ X ▢ X O ⇌."
+      },
+      {
+        "id": "advanced_023",
+        "tier": "advanced",
+        "name": "Contre Tenace",
+        "seq": [
+          "△",
+          "⇌",
+          "O",
+          "⇌",
+          "X",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Peut interrompre sur touche. Séquence : △ ⇌ O ⇌ X ⇌."
+      },
+      {
+        "id": "advanced_024",
+        "tier": "advanced",
+        "name": "Frappe lourde Féroce",
+        "seq": [
+          "O",
+          "▢",
+          "△",
+          "✦"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : O ▢ △ ✦."
+      },
+      {
+        "id": "advanced_025",
+        "tier": "advanced",
+        "name": "Frappe lourde Appuyé",
+        "seq": [
+          "O",
+          "✦",
+          "⇌",
+          "△",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : O ✦ ⇌ △ X."
+      },
+      {
+        "id": "advanced_026",
+        "tier": "advanced",
+        "name": "Frappe lourde Tranchant",
+        "seq": [
+          "▢",
+          "✦",
+          "△",
+          "X"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : ▢ ✦ △ X."
+      },
+      {
+        "id": "advanced_027",
+        "tier": "advanced",
+        "name": "Frappe lourde Vif",
+        "seq": [
+          "O",
+          "X",
+          "⇌",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : O X ⇌ ✦."
+      },
+      {
+        "id": "advanced_028",
+        "tier": "advanced",
+        "name": "Riposte Protecteur",
+        "seq": [
+          "▢",
+          "▢",
+          "△",
+          "▢",
+          "▢",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Séquence : ▢ ▢ △ ▢ ▢ ▢."
+      },
+      {
+        "id": "advanced_029",
+        "tier": "advanced",
+        "name": "Parade Tenace",
+        "seq": [
+          "△",
+          "O",
+          "X",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Séquence : △ O X △."
+      },
+      {
+        "id": "advanced_030",
+        "tier": "advanced",
+        "name": "Brise-garde Féroce",
+        "seq": [
+          "△",
+          "✦",
+          "✦",
+          "⇌",
+          "△"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ ✦ ⇌ △."
+      },
+      {
+        "id": "advanced_031",
+        "tier": "advanced",
+        "name": "Riposte Sobre",
+        "seq": [
+          "▢",
+          "▢",
+          "△",
+          "⇌"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : ▢ ▢ △ ⇌."
+      },
+      {
+        "id": "advanced_032",
+        "tier": "advanced",
+        "name": "Frappe lourde Tranchant",
+        "seq": [
+          "✦",
+          "✦",
+          "✦",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Séquence : ✦ ✦ ✦ ✦."
+      },
+      {
+        "id": "advanced_033",
+        "tier": "advanced",
+        "name": "Frappe lourde Brutal",
+        "seq": [
+          "X",
+          "✦",
+          "✦",
+          "▢",
+          "⇌",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : X ✦ ✦ ▢ ⇌ O."
+      },
+      {
+        "id": "advanced_034",
+        "tier": "advanced",
+        "name": "Parade Tenace",
+        "seq": [
+          "X",
+          "△",
+          "▢",
+          "△",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : X △ ▢ △ ⇌ ⇌."
+      },
+      {
+        "id": "advanced_035",
+        "tier": "advanced",
+        "name": "Frappe lourde Tranchant",
+        "seq": [
+          "✦",
+          "△",
+          "▢",
+          "⇌",
+          "✦",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ △ ▢ ⇌ ✦ X."
+      },
+      {
+        "id": "advanced_036",
+        "tier": "advanced",
+        "name": "Déstabilisation Féroce",
+        "seq": [
+          "X",
+          "O",
+          "▢",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Peut interrompre sur touche. Séquence : X O ▢ ⇌ ⇌."
+      },
+      {
+        "id": "advanced_037",
+        "tier": "advanced",
+        "name": "Brise-garde Tendu",
+        "seq": [
+          "✦",
+          "△",
+          "O",
+          "X",
+          "⇌"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ △ O X ⇌."
+      },
+      {
+        "id": "advanced_038",
+        "tier": "advanced",
+        "name": "Choc Sec",
+        "seq": [
+          "✦",
+          "X",
+          "O",
+          "✦",
+          "X",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Séquence : ✦ X O ✦ X X."
+      },
+      {
+        "id": "advanced_039",
+        "tier": "advanced",
+        "name": "Riposte Prudent",
+        "seq": [
+          "△",
+          "▢",
+          "X",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Séquence : △ ▢ X △."
+      },
+      {
+        "id": "advanced_040",
+        "tier": "advanced",
+        "name": "Brise-garde Tranchant",
+        "seq": [
+          "△",
+          "✦",
+          "X",
+          "⇌",
+          "▢",
+          "O"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ X ⇌ ▢ O."
+      },
+      {
+        "id": "advanced_041",
+        "tier": "advanced",
+        "name": "Marteau Précis",
+        "seq": [
+          "✦",
+          "△",
+          "X",
+          "⇌",
+          "✦",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ △ X ⇌ ✦ ✦."
+      },
+      {
+        "id": "advanced_042",
+        "tier": "advanced",
+        "name": "Frappe lourde Tendu",
+        "seq": [
+          "✦",
+          "X",
+          "⇌",
+          "△",
+          "△",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ X ⇌ △ △ △."
+      },
+      {
+        "id": "advanced_043",
+        "tier": "advanced",
+        "name": "Brise-garde Sec",
+        "seq": [
+          "▢",
+          "△",
+          "⇌",
+          "X",
+          "X",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ▢ △ ⇌ X X ✦."
+      },
+      {
+        "id": "advanced_044",
+        "tier": "advanced",
+        "name": "Riposte Calme",
+        "seq": [
+          "△",
+          "⇌",
+          "△",
+          "O",
+          "▢",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : △ ⇌ △ O ▢ △."
+      },
+      {
+        "id": "advanced_045",
+        "tier": "advanced",
+        "name": "Marteau Précis",
+        "seq": [
+          "⇌",
+          "△",
+          "✦",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ △ ✦ ⇌ ⇌."
+      },
+      {
+        "id": "advanced_046",
+        "tier": "advanced",
+        "name": "Brise-garde Soudain",
+        "seq": [
+          "✦",
+          "X",
+          "✦",
+          "⇌",
+          "△",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ X ✦ ⇌ △ ✦."
+      },
+      {
+        "id": "advanced_047",
+        "tier": "advanced",
+        "name": "Parade Prudent",
+        "seq": [
+          "▢",
+          "△",
+          "O",
+          "⇌",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : ▢ △ O ⇌ ▢."
+      },
+      {
+        "id": "advanced_048",
+        "tier": "advanced",
+        "name": "Parade Fermé",
+        "seq": [
+          "O",
+          "X",
+          "△",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Séquence : O X △ △."
+      },
+      {
+        "id": "advanced_049",
+        "tier": "advanced",
+        "name": "Riposte Stable",
+        "seq": [
+          "△",
+          "O",
+          "X",
+          "O"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Séquence : △ O X O."
+      },
+      {
+        "id": "advanced_050",
+        "tier": "advanced",
+        "name": "Contre Couvrant",
+        "seq": [
+          "X",
+          "▢",
+          "⇌",
+          "X",
+          "△"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Peut interrompre sur touche. Séquence : X ▢ ⇌ X △."
+      },
+      {
+        "id": "advanced_051",
+        "tier": "advanced",
+        "name": "Brise-garde Soudain",
+        "seq": [
+          "⇌",
+          "O",
+          "✦",
+          "⇌",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ⇌ O ✦ ⇌ ✦."
+      },
+      {
+        "id": "advanced_052",
+        "tier": "advanced",
+        "name": "Choc Précis",
+        "seq": [
+          "✦",
+          "X",
+          "△",
+          "⇌",
+          "▢"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ X △ ⇌ ▢."
+      },
+      {
+        "id": "advanced_053",
+        "tier": "advanced",
+        "name": "Brise-garde Tranchant",
+        "seq": [
+          "⇌",
+          "X",
+          "⇌",
+          "O",
+          "✦",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ⇌ X ⇌ O ✦ O."
+      },
+      {
+        "id": "advanced_054",
+        "tier": "advanced",
+        "name": "Brise-garde Direct",
+        "seq": [
+          "△",
+          "✦",
+          "▢",
+          "▢",
+          "⇌",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ ▢ ▢ ⇌ △."
+      },
+      {
+        "id": "advanced_055",
+        "tier": "advanced",
+        "name": "Brise-garde Vif",
+        "seq": [
+          "✦",
+          "⇌",
+          "X",
+          "⇌",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ✦ ⇌ X ⇌ X."
+      },
+      {
+        "id": "advanced_056",
+        "tier": "advanced",
+        "name": "Brise-garde Sec",
+        "seq": [
+          "✦",
+          "△",
+          "▢",
+          "X",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ △ ▢ X ⇌."
+      },
+      {
+        "id": "advanced_057",
+        "tier": "advanced",
+        "name": "Marteau Rythmé",
+        "seq": [
+          "△",
+          "✦",
+          "⇌",
+          "⇌",
+          "X",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ ⇌ ⇌ X ✦."
+      },
+      {
+        "id": "advanced_058",
+        "tier": "advanced",
+        "name": "Brise-garde Nerveux",
+        "seq": [
+          "⇌",
+          "△",
+          "✦",
+          "⇌",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ △ ✦ ⇌ X."
+      },
+      {
+        "id": "advanced_059",
+        "tier": "advanced",
+        "name": "Brise-garde Sec",
+        "seq": [
+          "✦",
+          "X",
+          "△",
+          "⇌"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ X △ ⇌."
+      },
+      {
+        "id": "advanced_060",
+        "tier": "advanced",
+        "name": "Choc Explosif",
+        "seq": [
+          "✦",
+          "X",
+          "⇌",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ✦ X ⇌ O."
+      },
+      {
+        "id": "advanced_061",
+        "tier": "advanced",
+        "name": "Parade Ancré",
+        "seq": [
+          "⇌",
+          "X",
+          "△",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ X △ ⇌."
+      },
+      {
+        "id": "advanced_062",
+        "tier": "advanced",
+        "name": "Contre Protecteur",
+        "seq": [
+          "⇌",
+          "△",
+          "⇌",
+          "O",
+          "O"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ △ ⇌ O O."
+      },
+      {
+        "id": "advanced_063",
+        "tier": "advanced",
+        "name": "Contre Stable",
+        "seq": [
+          "X",
+          "△",
+          "⇌",
+          "⇌",
+          "X",
+          "⇌"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une parade. Peut interrompre sur touche. Séquence : X △ ⇌ ⇌ X ⇌."
+      },
+      {
+        "id": "advanced_064",
+        "tier": "advanced",
+        "name": "Riposte Rigoureux",
+        "seq": [
+          "X",
+          "O",
+          "O",
+          "△",
+          "▢",
+          "⇌"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : X O O △ ▢ ⇌."
+      },
+      {
+        "id": "advanced_065",
+        "tier": "advanced",
+        "name": "Brise-garde Soudain",
+        "seq": [
+          "⇌",
+          "△",
+          "✦",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ △ ✦ ✦."
+      },
+      {
+        "id": "advanced_066",
+        "tier": "advanced",
+        "name": "Brise-garde Nerveux",
+        "seq": [
+          "▢",
+          "▢",
+          "▢",
+          "✦",
+          "△"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : ▢ ▢ ▢ ✦ △."
+      },
+      {
+        "id": "advanced_067",
+        "tier": "advanced",
+        "name": "Choc Précis",
+        "seq": [
+          "X",
+          "△",
+          "✦",
+          "O",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Séquence : X △ ✦ O X."
+      },
+      {
+        "id": "advanced_068",
+        "tier": "advanced",
+        "name": "Choc Féroce",
+        "seq": [
+          "✦",
+          "✦",
+          "✦",
+          "⇌",
+          "△",
+          "△"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ ✦ ✦ ⇌ △ △."
+      },
+      {
+        "id": "advanced_069",
+        "tier": "advanced",
+        "name": "Choc Direct",
+        "seq": [
+          "X",
+          "O",
+          "▢",
+          "△",
+          "✦"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : X O ▢ △ ✦."
+      },
+      {
+        "id": "advanced_070",
+        "tier": "advanced",
+        "name": "Coup de rupture Explosif",
+        "seq": [
+          "O",
+          "▢",
+          "X",
+          "⇌",
+          "⇌",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Peut interrompre sur touche. Séquence : O ▢ X ⇌ ⇌ ▢."
+      },
+      {
+        "id": "advanced_071",
+        "tier": "advanced",
+        "name": "Riposte Réactif",
+        "seq": [
+          "△",
+          "X",
+          "X",
+          "△",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une parade. Séquence : △ X X △ X."
+      },
+      {
+        "id": "advanced_072",
+        "tier": "advanced",
+        "name": "Marteau Appuyé",
+        "seq": [
+          "△",
+          "⇌",
+          "✦",
+          "X",
+          "▢",
+          "⇌"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ⇌ ✦ X ▢ ⇌."
+      },
+      {
+        "id": "advanced_073",
+        "tier": "advanced",
+        "name": "Brise-garde Tendu",
+        "seq": [
+          "⇌",
+          "✦",
+          "▢",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ⇌ ✦ ▢ ▢."
+      },
+      {
+        "id": "advanced_074",
+        "tier": "advanced",
+        "name": "Contre Réactif",
+        "seq": [
+          "△",
+          "▢",
+          "▢",
+          "O",
+          "⇌",
+          "X"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : △ ▢ ▢ O ⇌ X."
+      },
+      {
+        "id": "advanced_075",
+        "tier": "advanced",
+        "name": "Parade Protecteur",
+        "seq": [
+          "⇌",
+          "△",
+          "⇌",
+          "X",
+          "X",
+          "△"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ △ ⇌ X X △."
+      },
+      {
+        "id": "advanced_076",
+        "tier": "advanced",
+        "name": "Brise-garde Explosif",
+        "seq": [
+          "⇌",
+          "✦",
+          "✦",
+          "O",
+          "△"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ ✦ ✦ O △."
+      },
+      {
+        "id": "advanced_077",
+        "tier": "advanced",
+        "name": "Parade Protecteur",
+        "seq": [
+          "▢",
+          "△",
+          "O",
+          "△",
+          "▢",
+          "O"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Séquence : ▢ △ O △ ▢ O."
+      },
+      {
+        "id": "advanced_078",
+        "tier": "advanced",
+        "name": "Contre Réactif",
+        "seq": [
+          "X",
+          "X",
+          "△",
+          "⇌",
+          "O",
+          "▢"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une parade. Peut interrompre sur touche. Séquence : X X △ ⇌ O ▢."
+      },
+      {
+        "id": "advanced_079",
+        "tier": "advanced",
+        "name": "Frappe lourde Précis",
+        "seq": [
+          "X",
+          "▢",
+          "▢",
+          "✦"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Séquence : X ▢ ▢ ✦."
+      },
+      {
+        "id": "advanced_080",
+        "tier": "advanced",
+        "name": "Brise-garde Explosif",
+        "seq": [
+          "△",
+          "▢",
+          "✦",
+          "△",
+          "✦",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : △ ▢ ✦ △ ✦ ▢."
+      },
+      {
+        "id": "advanced_081",
+        "tier": "advanced",
+        "name": "Frappe lourde Appuyé",
+        "seq": [
+          "O",
+          "△",
+          "△",
+          "✦",
+          "X",
+          "▢"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : O △ △ ✦ X ▢."
+      },
+      {
+        "id": "advanced_082",
+        "tier": "advanced",
+        "name": "Choc Appuyé",
+        "seq": [
+          "△",
+          "✦",
+          "⇌",
+          "O",
+          "O"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ ⇌ O O."
+      },
+      {
+        "id": "advanced_083",
+        "tier": "advanced",
+        "name": "Frappe lourde Tranchant",
+        "seq": [
+          "△",
+          "△",
+          "△",
+          "✦",
+          "⇌"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ △ △ ✦ ⇌."
+      },
+      {
+        "id": "advanced_084",
+        "tier": "advanced",
+        "name": "Choc Nerveux",
+        "seq": [
+          "▢",
+          "⇌",
+          "▢",
+          "⇌",
+          "⇌",
+          "✦"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ▢ ⇌ ▢ ⇌ ⇌ ✦."
+      },
+      {
+        "id": "advanced_085",
+        "tier": "advanced",
+        "name": "Frappe lourde Féroce",
+        "seq": [
+          "▢",
+          "▢",
+          "△",
+          "O",
+          "✦",
+          "X"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Séquence : ▢ ▢ △ O ✦ X."
+      },
+      {
+        "id": "advanced_086",
+        "tier": "advanced",
+        "name": "Choc Appuyé",
+        "seq": [
+          "⇌",
+          "⇌",
+          "⇌",
+          "X",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ⇌ ⇌ ⇌ X ✦."
+      },
+      {
+        "id": "advanced_087",
+        "tier": "advanced",
+        "name": "Frappe lourde Brutal",
+        "seq": [
+          "▢",
+          "O",
+          "✦",
+          "✦",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Séquence : ▢ O ✦ ✦ O."
+      },
+      {
+        "id": "advanced_088",
+        "tier": "advanced",
+        "name": "Brise-garde Tendu",
+        "seq": [
+          "✦",
+          "O",
+          "⇌",
+          "O",
+          "△",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ✦ O ⇌ O △ X."
+      },
+      {
+        "id": "advanced_089",
+        "tier": "advanced",
+        "name": "Coup de rupture Tendu",
+        "seq": [
+          "O",
+          "▢",
+          "⇌",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Peut interrompre sur touche. Séquence : O ▢ ⇌ ⇌ ⇌."
+      },
+      {
+        "id": "advanced_090",
+        "tier": "advanced",
+        "name": "Marteau Appuyé",
+        "seq": [
+          "▢",
+          "△",
+          "✦",
+          "✦"
+        ],
+        "description": "Optimisée pour créer un tempo. Contient une attaque lourde. Contient une parade. Séquence : ▢ △ ✦ ✦."
+      },
+      {
+        "id": "advanced_091",
+        "tier": "advanced",
+        "name": "Frappe lourde Nerveux",
+        "seq": [
+          "△",
+          "✦",
+          "⇌",
+          "X",
+          "O"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ ⇌ X O."
+      },
+      {
+        "id": "advanced_092",
+        "tier": "advanced",
+        "name": "Frappe lourde Tendu",
+        "seq": [
+          "⇌",
+          "✦",
+          "X",
+          "⇌",
+          "X",
+          "✦"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : ⇌ ✦ X ⇌ X ✦."
+      },
+      {
+        "id": "advanced_093",
+        "tier": "advanced",
+        "name": "Frappe lourde Explosif",
+        "seq": [
+          "✦",
+          "X",
+          "X",
+          "X",
+          "△"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Séquence : ✦ X X X △."
+      },
+      {
+        "id": "advanced_094",
+        "tier": "advanced",
+        "name": "Brise-garde Explosif",
+        "seq": [
+          "O",
+          "⇌",
+          "✦",
+          "X",
+          "▢"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Peut interrompre sur touche. Séquence : O ⇌ ✦ X ▢."
+      },
+      {
+        "id": "advanced_095",
+        "tier": "advanced",
+        "name": "Marteau Sec",
+        "seq": [
+          "O",
+          "✦",
+          "O",
+          "△",
+          "✦",
+          "⇌"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : O ✦ O △ ✦ ⇌."
+      },
+      {
+        "id": "advanced_096",
+        "tier": "advanced",
+        "name": "Choc Rapide",
+        "seq": [
+          "⇌",
+          "✦",
+          "O",
+          "X",
+          "△"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : ⇌ ✦ O X △."
+      },
+      {
+        "id": "advanced_097",
+        "tier": "advanced",
+        "name": "Brise-garde Direct",
+        "seq": [
+          "X",
+          "✦",
+          "O",
+          "O",
+          "▢",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Séquence : X ✦ O O ▢ X."
+      },
+      {
+        "id": "advanced_098",
+        "tier": "advanced",
+        "name": "Frappe lourde Rythmé",
+        "seq": [
+          "✦",
+          "O",
+          "▢",
+          "✦",
+          "X"
+        ],
+        "description": "Optimisée pour infliger des dégâts. Contient une attaque lourde. Séquence : ✦ O ▢ ✦ X."
+      },
+      {
+        "id": "advanced_099",
+        "tier": "advanced",
+        "name": "Brise-garde Direct",
+        "seq": [
+          "△",
+          "✦",
+          "△",
+          "▢",
+          "⇌",
+          "X"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une attaque lourde. Contient une parade. Peut interrompre sur touche. Séquence : △ ✦ △ ▢ ⇌ X."
+      },
+      {
+        "id": "advanced_100",
+        "tier": "advanced",
+        "name": "Riposte Prudent",
+        "seq": [
+          "△",
+          "▢",
+          "▢",
+          "O",
+          "⇌",
+          "O"
+        ],
+        "description": "Optimisée pour encaisser puis répondre. Contient une parade. Peut interrompre sur touche. Séquence : △ ▢ ▢ O ⇌ O."
+      }
+    ],
+    "unique": [
+      {
+        "id": "unique_001",
+        "tier": "unique",
+        "name": "Secret du Mentor #1",
+        "seq": [
+          "△",
+          "X",
+          "✦",
+          "⇌",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ X ✦ ⇌ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_002",
+        "tier": "unique",
+        "name": "Signature des Arcolas #2",
+        "seq": [
+          "▢",
+          "✦",
+          "⇌",
+          "▢",
+          "✦",
+          "▢",
+          "O",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ ✦ ⇌ ▢ ✦ ▢ O ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_003",
+        "tier": "unique",
+        "name": "Signature des Arcolas #3",
+        "seq": [
+          "△",
+          "O",
+          "✦",
+          "⇌",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ O ✦ ⇌ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_004",
+        "tier": "unique",
+        "name": "Signature de la Ruche #4",
+        "seq": [
+          "⇌",
+          "△",
+          "△",
+          "✦",
+          "X",
+          "X",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ △ △ ✦ X X ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_005",
+        "tier": "unique",
+        "name": "Secret de la Ruche #5",
+        "seq": [
+          "▢",
+          "✦",
+          "⇌",
+          "✦",
+          "X",
+          "△",
+          "O",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ ✦ ⇌ ✦ X △ O △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_006",
+        "tier": "unique",
+        "name": "Secret des Arcolas #6",
+        "seq": [
+          "⇌",
+          "▢",
+          "▢",
+          "✦",
+          "✦",
+          "▢",
+          "▢",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ ▢ ▢ ✦ ✦ ▢ ▢ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_007",
+        "tier": "unique",
+        "name": "Technique des Arcolas #7",
+        "seq": [
+          "▢",
+          "△",
+          "✦",
+          "✦",
+          "X",
+          "△",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ △ ✦ ✦ X △ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_008",
+        "tier": "unique",
+        "name": "Technique de la Ruche #8",
+        "seq": [
+          "✦",
+          "✦",
+          "△",
+          "O",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ✦ △ O X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_009",
+        "tier": "unique",
+        "name": "Secret du Mentor #9",
+        "seq": [
+          "X",
+          "△",
+          "X",
+          "✦",
+          "X",
+          "△",
+          "✦",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X △ X ✦ X △ ✦ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_010",
+        "tier": "unique",
+        "name": "Secret de la Ruche #10",
+        "seq": [
+          "✦",
+          "X",
+          "X",
+          "X",
+          "O",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ X X X O △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_011",
+        "tier": "unique",
+        "name": "Signature de Roor #11",
+        "seq": [
+          "✦",
+          "✦",
+          "⇌",
+          "✦",
+          "▢",
+          "▢",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ✦ ⇌ ✦ ▢ ▢ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_012",
+        "tier": "unique",
+        "name": "Technique de Soara #12",
+        "seq": [
+          "△",
+          "✦",
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ✦ X O X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_013",
+        "tier": "unique",
+        "name": "Secret de Roor #13",
+        "seq": [
+          "⇌",
+          "✦",
+          "O",
+          "✦",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ ✦ O ✦ ⇌ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_014",
+        "tier": "unique",
+        "name": "Signature du Mentor #14",
+        "seq": [
+          "✦",
+          "⇌",
+          "X",
+          "△",
+          "▢",
+          "▢",
+          "X",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ⇌ X △ ▢ ▢ X △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_015",
+        "tier": "unique",
+        "name": "Technique du Mentor #15",
+        "seq": [
+          "✦",
+          "⇌",
+          "✦",
+          "X",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ⇌ ✦ X ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_016",
+        "tier": "unique",
+        "name": "Secret des Arcolas #16",
+        "seq": [
+          "✦",
+          "△",
+          "✦",
+          "✦",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ △ ✦ ✦ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_017",
+        "tier": "unique",
+        "name": "Signature de l’Ascension #17",
+        "seq": [
+          "⇌",
+          "⇌",
+          "⇌",
+          "✦",
+          "O",
+          "△",
+          "✦",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ ⇌ ⇌ ✦ O △ ✦ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_018",
+        "tier": "unique",
+        "name": "Secret de la Ruche #18",
+        "seq": [
+          "△",
+          "X",
+          "▢",
+          "⇌",
+          "▢",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ X ▢ ⇌ ▢ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_019",
+        "tier": "unique",
+        "name": "Signature de l’Ascension #19",
+        "seq": [
+          "X",
+          "O",
+          "X",
+          "X",
+          "O",
+          "⇌",
+          "⇌",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X O X X O ⇌ ⇌ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_020",
+        "tier": "unique",
+        "name": "Signature de Soara #20",
+        "seq": [
+          "✦",
+          "⇌",
+          "O",
+          "⇌",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ⇌ O ⇌ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_021",
+        "tier": "unique",
+        "name": "Signature des Arcolas #21",
+        "seq": [
+          "▢",
+          "▢",
+          "⇌",
+          "▢",
+          "O",
+          "X",
+          "✦",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ ▢ ⇌ ▢ O X ✦ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_022",
+        "tier": "unique",
+        "name": "Signature de la Ruche #22",
+        "seq": [
+          "X",
+          "O",
+          "△",
+          "✦",
+          "✦",
+          "O"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X O △ ✦ ✦ O. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_023",
+        "tier": "unique",
+        "name": "Technique des Arcolas #23",
+        "seq": [
+          "▢",
+          "△",
+          "▢",
+          "✦",
+          "X",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ △ ▢ ✦ X △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_024",
+        "tier": "unique",
+        "name": "Technique des Arcolas #24",
+        "seq": [
+          "⇌",
+          "O",
+          "✦",
+          "X",
+          "O",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ O ✦ X O ⇌ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_025",
+        "tier": "unique",
+        "name": "Secret de Roor #25",
+        "seq": [
+          "X",
+          "⇌",
+          "▢",
+          "✦",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X ⇌ ▢ ✦ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_026",
+        "tier": "unique",
+        "name": "Technique de Roor #26",
+        "seq": [
+          "✦",
+          "⇌",
+          "X",
+          "▢",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ⇌ X ▢ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_027",
+        "tier": "unique",
+        "name": "Secret de l’Ascension #27",
+        "seq": [
+          "△",
+          "⇌",
+          "✦",
+          "⇌",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ⇌ ✦ ⇌ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_028",
+        "tier": "unique",
+        "name": "Signature du Mentor #28",
+        "seq": [
+          "△",
+          "✦",
+          "▢",
+          "⇌",
+          "⇌",
+          "⇌",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ✦ ▢ ⇌ ⇌ ⇌ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_029",
+        "tier": "unique",
+        "name": "Technique de l’Ascension #29",
+        "seq": [
+          "✦",
+          "O",
+          "⇌",
+          "O",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ O ⇌ O △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_030",
+        "tier": "unique",
+        "name": "Technique de Roor #30",
+        "seq": [
+          "△",
+          "▢",
+          "O",
+          "X",
+          "✦",
+          "⇌",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ▢ O X ✦ ⇌ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_031",
+        "tier": "unique",
+        "name": "Technique de Roor #31",
+        "seq": [
+          "△",
+          "▢",
+          "✦",
+          "⇌",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ▢ ✦ ⇌ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_032",
+        "tier": "unique",
+        "name": "Secret de la Ruche #32",
+        "seq": [
+          "O",
+          "▢",
+          "✦",
+          "△",
+          "⇌",
+          "⇌",
+          "⇌",
+          "O"
+        ],
+        "description": "Technique rare à forte identité. Séquence : O ▢ ✦ △ ⇌ ⇌ ⇌ O. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_033",
+        "tier": "unique",
+        "name": "Technique de Soara #33",
+        "seq": [
+          "△",
+          "✦",
+          "⇌",
+          "✦",
+          "O"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ✦ ⇌ ✦ O. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_034",
+        "tier": "unique",
+        "name": "Technique de Soara #34",
+        "seq": [
+          "✦",
+          "▢",
+          "✦",
+          "△",
+          "▢",
+          "△",
+          "O",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ▢ ✦ △ ▢ △ O ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_035",
+        "tier": "unique",
+        "name": "Signature des Arcolas #35",
+        "seq": [
+          "O",
+          "O",
+          "⇌",
+          "✦",
+          "X",
+          "O",
+          "⇌",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : O O ⇌ ✦ X O ⇌ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_036",
+        "tier": "unique",
+        "name": "Signature de la Ruche #36",
+        "seq": [
+          "▢",
+          "⇌",
+          "▢",
+          "X",
+          "▢",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ ⇌ ▢ X ▢ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_037",
+        "tier": "unique",
+        "name": "Secret de Soara #37",
+        "seq": [
+          "O",
+          "X",
+          "O",
+          "O",
+          "✦",
+          "△",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : O X O O ✦ △ △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_038",
+        "tier": "unique",
+        "name": "Signature de l’Ascension #38",
+        "seq": [
+          "X",
+          "✦",
+          "⇌",
+          "X",
+          "O",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X ✦ ⇌ X O X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_039",
+        "tier": "unique",
+        "name": "Signature des Arcolas #39",
+        "seq": [
+          "⇌",
+          "✦",
+          "X",
+          "X",
+          "O"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ ✦ X X O. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_040",
+        "tier": "unique",
+        "name": "Signature des Arcolas #40",
+        "seq": [
+          "▢",
+          "✦",
+          "△",
+          "▢",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ▢ ✦ △ ▢ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_041",
+        "tier": "unique",
+        "name": "Technique de la Ruche #41",
+        "seq": [
+          "△",
+          "✦",
+          "△",
+          "▢",
+          "⇌"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ✦ △ ▢ ⇌. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_042",
+        "tier": "unique",
+        "name": "Signature de la Ruche #42",
+        "seq": [
+          "△",
+          "X",
+          "✦",
+          "⇌",
+          "⇌",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ X ✦ ⇌ ⇌ △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_043",
+        "tier": "unique",
+        "name": "Signature de Roor #43",
+        "seq": [
+          "✦",
+          "O",
+          "✦",
+          "▢",
+          "X",
+          "△"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ O ✦ ▢ X △. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_044",
+        "tier": "unique",
+        "name": "Technique des Arcolas #44",
+        "seq": [
+          "✦",
+          "⇌",
+          "✦",
+          "O",
+          "O",
+          "X",
+          "✦",
+          "X"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ ⇌ ✦ O O X ✦ X. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_045",
+        "tier": "unique",
+        "name": "Signature du Mentor #45",
+        "seq": [
+          "O",
+          "△",
+          "▢",
+          "X",
+          "O",
+          "△",
+          "X",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : O △ ▢ X O △ X ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_046",
+        "tier": "unique",
+        "name": "Technique de l’Ascension #46",
+        "seq": [
+          "X",
+          "✦",
+          "▢",
+          "✦",
+          "⇌",
+          "⇌",
+          "▢",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X ✦ ▢ ✦ ⇌ ⇌ ▢ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_047",
+        "tier": "unique",
+        "name": "Technique de l’Ascension #47",
+        "seq": [
+          "⇌",
+          "X",
+          "✦",
+          "✦",
+          "X",
+          "△",
+          "✦"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ⇌ X ✦ ✦ X △ ✦. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_048",
+        "tier": "unique",
+        "name": "Signature de Roor #48",
+        "seq": [
+          "△",
+          "✦",
+          "△",
+          "⇌",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : △ ✦ △ ⇌ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_049",
+        "tier": "unique",
+        "name": "Secret de la Ruche #49",
+        "seq": [
+          "X",
+          "✦",
+          "✦",
+          "X",
+          "⇌",
+          "X",
+          "▢",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : X ✦ ✦ X ⇌ X ▢ ▢. À réserver aux moments clés."
+      },
+      {
+        "id": "unique_050",
+        "tier": "unique",
+        "name": "Technique de Roor #50",
+        "seq": [
+          "✦",
+          "△",
+          "▢",
+          "X",
+          "△",
+          "△",
+          "▢",
+          "▢"
+        ],
+        "description": "Technique rare à forte identité. Séquence : ✦ △ ▢ X △ △ ▢ ▢. À réserver aux moments clés."
+      }
+    ]
+  },
+  "reflexes": [
+    {
+      "id": "reflex_01",
+      "name": "Réflexe — Rupture 1",
+      "trigger": "Quand tu subis des dégâts",
+      "effect": "ta prochaine attaque gagne +1 dé d’attaque",
+      "drawback": "ne fonctionne pas en duel offensif",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_02",
+      "name": "Réflexe — Garde vive 2",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "ne fonctionne pas en duel offensif",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_03",
+      "name": "Réflexe — Coup d’œil 3",
+      "trigger": "Quand tu termines une technique",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "se déclenche 1 fois par combat",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_04",
+      "name": "Réflexe — Coup d’œil 4",
+      "trigger": "Quand tu termines une technique",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_05",
+      "name": "Réflexe — Rupture 5",
+      "trigger": "Quand tu bloques entièrement une attaque",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_06",
+      "name": "Réflexe — Piqûre 6",
+      "trigger": "Quand tu joues O (attente)",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "se déclenche 1 fois par combat",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_07",
+      "name": "Réflexe — Fulgurance 7",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "ta prochaine garde gagne +1 dé de défense",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_08",
+      "name": "Réflexe — Garde vive 8",
+      "trigger": "Quand tu bloques entièrement une attaque",
+      "effect": "ta prochaine garde gagne +1 dé de défense",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_09",
+      "name": "Réflexe — Rupture 9",
+      "trigger": "Quand tu joues O (attente)",
+      "effect": "tu révèles le prochain symbole adverse",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_10",
+      "name": "Réflexe — Rupture 10",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_11",
+      "name": "Réflexe — Adrénaline 11",
+      "trigger": "Quand tu joues O (attente)",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "ne fonctionne pas en duel offensif",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_12",
+      "name": "Réflexe — Rupture 12",
+      "trigger": "Quand tu subis des dégâts",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "se déclenche 1 fois par combat",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_13",
+      "name": "Réflexe — Coup d’œil 13",
+      "trigger": "Quand tu gagnes un duel offensif",
+      "effect": "tu révèles le prochain symbole adverse",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_14",
+      "name": "Réflexe — Instinct 14",
+      "trigger": "Quand tu gagnes un duel offensif",
+      "effect": "tu révèles le prochain symbole adverse",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_15",
+      "name": "Réflexe — Garde vive 15",
+      "trigger": "Quand tu bloques entièrement une attaque",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "ne fonctionne pas en duel offensif",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_16",
+      "name": "Réflexe — Sursaut 16",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "ne fonctionne pas si tu es à 0 énergie",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_17",
+      "name": "Réflexe — Coup d’œil 17",
+      "trigger": "Quand tu termines une technique",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_18",
+      "name": "Réflexe — Rupture 18",
+      "trigger": "Quand tu joues O (attente)",
+      "effect": "ta prochaine garde gagne +1 dé de défense",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_19",
+      "name": "Réflexe — Adrénaline 19",
+      "trigger": "Quand tu subis des dégâts",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "ne fonctionne pas si tu es à 0 énergie",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_20",
+      "name": "Réflexe — Rupture 20",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "ta prochaine attaque gagne +1 dé d’attaque",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_21",
+      "name": "Réflexe — Rupture 21",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "ne fonctionne pas en duel offensif",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_22",
+      "name": "Réflexe — Sursaut 22",
+      "trigger": "Quand tu gagnes un duel offensif",
+      "effect": "tu gagnes +1 énergie (cap Emax)",
+      "drawback": "ne fonctionne pas si tu es à 0 énergie",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_23",
+      "name": "Réflexe — Fulgurance 23",
+      "trigger": "Quand tu bloques entièrement une attaque",
+      "effect": "ta prochaine attaque gagne +1 dé d’attaque",
+      "drawback": "désactive pendant 2 tours après déclenchement",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_24",
+      "name": "Réflexe — Piqûre 24",
+      "trigger": "Quand tu subis des dégâts",
+      "effect": "ta prochaine attaque gagne +1 dé d’attaque",
+      "drawback": "ne fonctionne pas si tu es à 0 énergie",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_25",
+      "name": "Réflexe — Fulgurance 25",
+      "trigger": "Quand tu termines une technique",
+      "effect": "ta prochaine attaque gagne +1 dé d’attaque",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_26",
+      "name": "Réflexe — Piqûre 26",
+      "trigger": "Quand tu bloques entièrement une attaque",
+      "effect": "ta prochaine garde gagne +1 dé de défense",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_27",
+      "name": "Réflexe — Rupture 27",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "l’adversaire perd 1 énergie (min 0)",
+      "drawback": "se déclenche 1 fois par combat",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_28",
+      "name": "Réflexe — Piqûre 28",
+      "trigger": "Quand tu subis des dégâts",
+      "effect": "ta prochaine attaque gagne +1 dé d’attaque",
+      "drawback": "ne fonctionne pas si tu es à 0 énergie",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_29",
+      "name": "Réflexe — Instinct 29",
+      "trigger": "Quand tu bloques entièrement une attaque",
+      "effect": "tu gagnes +1 énergie (cap Emax)",
+      "drawback": "coûte 1 énergie quand il se déclenche",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    },
+    {
+      "id": "reflex_30",
+      "name": "Réflexe — Fulgurance 30",
+      "trigger": "Quand tu es ciblé par une attaque",
+      "effect": "tu réduis les dégâts subis de 1 (min 0)",
+      "drawback": "se déclenche 1 fois par combat",
+      "description": "Réflexe (passif) : se déclenche automatiquement selon la condition."
+    }
+  ]
+}
